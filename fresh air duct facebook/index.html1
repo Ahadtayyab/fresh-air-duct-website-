@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Form</title>
+
+    <style>
+        /* Page ki basic styling */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f0f2f5; /* Halka grey background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* Form ka main container (Card) */
+        .booking-form-section {
+            max-width: 500px; /* Form ki max width */
+            width: 100%;
+            margin: 20px auto;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Halka shadow */
+        }
+
+        /* Form ki Heading */
+        .booking-form-section h2 {
+            text-align: center;
+            font-size: 1.8rem;
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        /* Form ke Labels (Full Name, Email, etc.) */
+        .contact-form label {
+            display: block; /* Label ko poori line deta hai */
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 8px;
+            margin-top: 15px; /* Har field ke beech gap */
+        }
+
+        /* Pehle label par extra gap na ho */
+        .contact-form label:first-of-type {
+            margin-top: 0;
+        }
+
+        /* Saare Input aur Select fields */
+        .contact-form input[type="text"],
+        .contact-form input[type="email"],
+        .contact-form input[type="tel"],
+        .contact-form input[type="date"],
+        .contact-form select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-sizing: border-box; /* Padding ko width ke andar rakhta hai */
+            font-size: 1rem;
+            color: #333;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Jab kisi field par click (focus) karein */
+        .contact-form input:focus,
+        .contact-form select:focus {
+            outline: none;
+            border-color: #007bff; /* Blue border */
+            box-shadow: 0 0 5px rgba(0, 123, 255, 0.25); /* Halka blue glow */
+        }
+
+        /* Submit Button */
+        .contact-form button[type="submit"] {
+            width: 100%;
+            padding: 15px;
+            margin-top: 25px; /* Button se pehle gap */
+            background-color: #007bff;
+            color: white;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        /* Button par mouse le jaane par (hover) */
+        .contact-form button[type="submit"]:hover {
+            background-color: #0056b3; /* Thoda dark blue */
+        }
+
+        /* Mobile ke liye halki si adjustment */
+        @media (max-width: 600px) {
+            .booking-form-section {
+                padding: 20px;
+            }
+            .booking-form-section h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="booking-form-section">
+        <h2>Book Your Service Today</h2>
+        <form action="https://formspree.io/f/mvgwyopq" method="POST" class="contact-form">
+            
+            <label for="name">Full Name</label>
+            <input type="text" name="name" id="name" required>
+            
+            <label for="email">Email Address</label>
+            <input type="email" name="email" id="email" required>
+            
+            <label for="phone">Phone Number</label>
+            <input type="tel" name="phone" id="phone" required>
+            
+            <label for="address">Complete Address</label>
+            <input type="text" name="address" id="address" required>
+            
+            <label for="service">Service Type</label>
+            <select name="service" id="service" required>
+                <option value="Air Duct Cleaning">Air Duct Cleaning</option>
+                <option value="Chimney Cleaning">Chimney Cleaning</option>
+                <option value="Dryer Vent Cleaning">Dryer Vent Cleaning</option>
+                <option value="Other">Other</option>
+            </select>
+            
+            <label for="date">Preferred Date</label>
+            <input type="date" name="date" id="date" required>
+            
+            <label for="time">Preferred Time</label>
+            <select name="time" id="time" required>
+                <option value="08:00 AM">08:00 AM</option>
+                <option value="09:00 AM">09:00 AM</option>
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="11:00 AM">11:00 AM</option>
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="01:00 PM">01:00 PM</option>
+                <option value="02:00 PM">02:00 PM</option>
+                <option value="03:00 PM">03:00 PM</option>
+                <option value="04:00 PM">04:00 PM</option>
+                <option value="05:00 PM">05:00 PM</option>
+                <option value="06:00 PM">06:00 PM</option>
+                <option value="07:00 PM">07:00 PM</option>
+                <option value="08:00 PM">08:00 PM</option>
+            </select>
+            
+            <button type="submit">Book Now</button>
+        </form>
+    </div>
+
+</body>
+</html>
